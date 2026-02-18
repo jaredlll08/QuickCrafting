@@ -1,7 +1,7 @@
 {
     "Group": "BlameJared",
     "Name": "QuickCrafting",
-    "Version": "1.0.0",
+    "Version": "1.0.2",
     "Description": "Allows you to change the crafting time of recipes!",
     "Authors": [
         {
@@ -10,7 +10,7 @@
         }
     ],
     "Website": "https://legacy.curseforge.com/hytale/mods/quick-crafting",
-    "ServerVersion": "*",
+    "ServerVersion": "2026.02.18-f3b8fff95",
     "Dependencies": {
         "Hytale:EntityModule": "*"
     },
